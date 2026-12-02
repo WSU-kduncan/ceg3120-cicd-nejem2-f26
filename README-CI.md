@@ -225,6 +225,12 @@ The following screenshots are saved in the `images/screenshots/` directory:
 
 These screenshots provide evidence that the workflow successfully builds, publishes, and maintains multiple versions of my Docker image.
 
+## Project 7 contents 
+
+### EC2 Network Configuration
+
+I use an Elastic IP address for my EC2 instance to provide a consistent public IP address. This is important because GitHub needs a fixed destination address to send webhook notifications to my application server. I also configure the security group to allow only the required network traffic for SSH, the website, and the webhook listener.
+
 # Resources
 
 The following resources helped me complete this project:
