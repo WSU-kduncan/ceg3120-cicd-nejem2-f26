@@ -239,6 +239,17 @@ I use an Elastic IP address for my EC2 instance to provide a consistent public I
 - Start a new container using the updated image.
 - Keep the container configured to restart automatically.
 
+### what happens after running the dployment command
+
+```./deployment/refresh.sh```
+
+### what happens after running the command
+- Docker checks Docker Hub for the latest image.
+- The existing tech-hub container is stopped and removed.
+- A new container is created using the latest image.
+- The script prints:
+```Deployment completed successfully!```
+
 # Resources
 
 The following resources helped me complete this project:
