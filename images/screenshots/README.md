@@ -41,6 +41,10 @@
 ## Website running through EC2 public IP
 <img width="1457" height="272" alt="image" src="https://github.com/user-attachments/assets/97900d55-a83f-443c-a845-724901034644" />
 
+## starting the service and checking the status 
+<img width="1887" height="441" alt="image" src="https://github.com/user-attachments/assets/dafabeb9-d4cd-48e1-93a0-2adac863dea4" />
+
+
 
 
 
