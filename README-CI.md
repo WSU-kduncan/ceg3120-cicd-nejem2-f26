@@ -231,6 +231,14 @@ These screenshots provide evidence that the workflow successfully builds, publis
 
 I use an Elastic IP address for my EC2 instance to provide a consistent public IP address. This is important because GitHub needs a fixed destination address to send webhook notifications to my application server. I also configure the security group to allow only the required network traffic for SSH, the website, and the webhook listener.
 
+### The purpose of the script
+
+- Pull the newest Docker image from Docker Hub.
+- Stop the currently running website container.
+- Remove the old container.
+- Start a new container using the updated image.
+- Keep the container configured to restart automatically.
+
 # Resources
 
 The following resources helped me complete this project:
