@@ -254,6 +254,11 @@ I use an Elastic IP address for my EC2 instance to provide a consistent public I
 
 I installed adnanh/webhook on my Ubuntu EC2 instance using Ubuntu's package manager. This software allows my EC2 instance to receive HTTP webhook notifications and execute scripts when specific conditions are met. I verified the installation using the which webhook and webhook -help commands.
 
+## Webhook Listener Setup
+I installed adnanh/webhook version 2.8.0 on my EC2 instance. I created a hook definition that listens for GitHub webhook requests and validates the request using an HMAC-SHA256 secret.
+
+I also configured a systemd service so the webhook listener starts automatically when the EC2 instance boots. I verified that the service is active and that port 9000 is listening for incoming requests.
+
 # Resources
 
 The following resources helped me complete this project:
