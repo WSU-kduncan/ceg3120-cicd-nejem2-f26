@@ -33,6 +33,15 @@
 ## github-version-1.1 
 <img width="1436" height="886" alt="image" src="https://github.com/user-attachments/assets/b5d7f539-6dcc-404e-b1b6-59622fbd3238" />
 
+## Screen shots for project 7 
+
+### EC2 instance and Security Group inbound rules
+<img width="1817" height="616" alt="image" src="https://github.com/user-attachments/assets/5c8a428e-93c3-46f3-94de-adfecac9085c" />
+
+## Website running through EC2 public IP
+<img width="1457" height="272" alt="image" src="https://github.com/user-attachments/assets/97900d55-a83f-443c-a845-724901034644" />
+
+
 
 
 
