@@ -56,6 +56,10 @@
 ## checking in the terminal for the webhook logs and running the docker ps image to see if everything is running 
 <img width="1456" height="200" alt="image" src="https://github.com/user-attachments/assets/b33b106c-3ff5-4f87-a40e-0bdb7913e4bd" />
 
+## github actions showing the successful v1.2.0 workflow 
+<img width="1462" height="292" alt="image" src="https://github.com/user-attachments/assets/498754a0-4657-4b96-9370-ccc11cdb876e" />
+
+
 
 
 
