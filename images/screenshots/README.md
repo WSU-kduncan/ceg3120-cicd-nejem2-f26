@@ -47,6 +47,18 @@
 ## Verifying the webhook listener
 <img width="1892" height="307" alt="image" src="https://github.com/user-attachments/assets/8d57016f-eec7-4110-a6f7-f5747312588e" />
 
+## testing the connection of EC2 at port 900 to see if its running 
+<img width="860" height="272" alt="image" src="https://github.com/user-attachments/assets/8e0d9edb-dc67-4380-a520-6497281e7a4f" />
+
+## the webhook executed successfully and its receiving
+<img width="1207" height="242" alt="image" src="https://github.com/user-attachments/assets/7a2fc1a5-c8aa-4025-ba03-5af7050d07ad" />
+
+## checking in the terminal for the webhook logs and running the docker ps image to see if everything is running 
+<img width="1456" height="200" alt="image" src="https://github.com/user-attachments/assets/b33b106c-3ff5-4f87-a40e-0bdb7913e4bd" />
+
+
+
+
 
 
 
