@@ -256,8 +256,15 @@ I installed adnanh/webhook on my Ubuntu EC2 instance using Ubuntu's package mana
 
 ## Webhook Listener Setup
 I installed adnanh/webhook version 2.8.0 on my EC2 instance. I created a hook definition that listens for GitHub webhook requests and validates the request using an HMAC-SHA256 secret.
-
 I also configured a systemd service so the webhook listener starts automatically when the EC2 instance boots. I verified that the service is active and that port 9000 is listening for incoming requests.
+
+## the workflow now works from end to end: 
+- You push a version tag (v1.2.0) to GitHub
+- GitHub Actions builds and publishes the Docker image to Docker Hub.
+- GitHub sends a workflow_run.completed event.
+- EC2 receives the webhook and validates the HMAC signature.
+- The github-deploy hook runs refresh.sh.
+- The old container is replaced with the latest Docker image.
 
 # Resources
 
