@@ -62,6 +62,10 @@
 ## proof of testing the webhook when creating a invalid signature checking the logs and confirming that it didn't change and not went through 
 <img width="922" height="232" alt="image" src="https://github.com/user-attachments/assets/6feb8f18-a2fa-42cc-b1e3-764e75cd3b55" />
 
+## Website open in browser and container running
+<img width="1655" height="1072" alt="image" src="https://github.com/user-attachments/assets/5bddf3bc-650c-49f5-a934-f87d27b682cb" />
+
+
 
 
 
