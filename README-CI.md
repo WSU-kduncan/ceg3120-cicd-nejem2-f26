@@ -57,6 +57,24 @@ flowchart TD
     class K,L,M,N result
     class O,P note
 ```
+## Deployment Architecture
+
+The diagram below shows how GitHub Actions, Docker Hub, GitHub Webhooks, and the EC2 instance work together to automatically deploy the website.
+
+```mermaid
+flowchart TD
+    A[Developer pushes version tag] --> B[GitHub Actions]
+    B --> C[Build Docker Image]
+    C --> D[Push Image to Docker Hub]
+    D --> E[GitHub Workflow Run Completed]
+    E --> F[GitHub Webhook]
+    F --> G[EC2 Webhook Listener]
+    G --> H[Validate HMAC Signature]
+    H --> I[Run refresh.sh]
+    I --> J[Pull Latest Docker Image]
+    J --> K[Replace Running Container]
+    K --> L[Updated Website]
+```
 
 ## Project Status
 
@@ -265,6 +283,11 @@ I also configured a systemd service so the webhook listener starts automatically
 - EC2 receives the webhook and validates the HMAC signature.
 - The github-deploy hook runs refresh.sh.
 - The old container is replaced with the latest Docker image.
+
+## Webhook Security Testing
+I tested the webhook using a request with an invalid HMAC-SHA256 signature. The webhook rejected the request because the signature did not pass validation. I checked the webhook logs and confirmed that an error occurred while evaluating the hook rules.
+
+I also compared the Docker container ID before and after the test. The ID remained unchanged, confirming that the deployment script was not executed and the running container was not replaced.
 
 # Resources
 
