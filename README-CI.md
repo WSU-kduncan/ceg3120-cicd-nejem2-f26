@@ -289,6 +289,58 @@ I tested the webhook using a request with an invalid HMAC-SHA256 signature. The 
 
 I also compared the Docker container ID before and after the test. The ID remained unchanged, confirming that the deployment script was not executed and the running container was not replaced.
 
+## Useful Commands Reference
+
+ I used The following commands during Project 7 to configure the EC2 instance, manage Docker containers, set up the webhook listener, and test automated deployment.
+
+ ### 1. System and package managment 
+ | Command | Purpose |
+|---|---|
+| `docker ps` | Lists running containers. |
+| `docker images` | Lists Docker images. |
+| `docker pull` | Downloads an image from Docker Hub. |
+| `sudo apt update` |Updates the package lists.|
+| `sudo apt install webhook -y` | Installs the webhook listener. |
+| `which webhook` | Finds the webhook executable. |
+| `webhook -version` | Displays the webhook version. |
+| `webhook -help` | Displays available options. |
+
+### 2. Docker Commands
+
+| Command | Purpose |
+|---|---|
+| `docker --version` | Checks Docker version. |
+| `docker ps` | Lists running containers. |
+| `docker ps -a` | Lists all containers. |
+| `docker images` | Lists Docker images. |
+| `docker pull jojonij/tech-hub:latest` | Downloads the latest image. |
+| `docker inspect tech-hub` | Displays container information. |
+| `docker inspect --format '{{.Id}}' tech-hub` | Displays the container ID. |
+| `docker inspect --format '{{.HostConfig.RestartPolicy.Name}}' tech-hub` | Checks the restart policy. |
+| `docker logs tech-hub` | Displays container logs. |
+| `curl http://localhost` | Tests the website locally. |
+
+### 4. Webhook and Service Commands
+
+| Command | Purpose |
+|---|---|
+| `sudo cp deployment/webhook.service /etc/systemd/system/webhook.service` | Copies the service file. |
+| `sudo systemctl daemon-reload` | Reloads systemd configuration. |
+| `sudo systemctl enable webhook` | Enables the service at startup. |
+| `sudo systemctl start webhook` | Starts the webhook service. |
+| `sudo systemctl status webhook` | Checks service status. |
+
+### 7. Important Project Files
+
+| File | Purpose |
+|---|---|
+| `deployment/refresh.sh` | Pulls the latest image and replaces the running container. |
+| `deployment/hooks.json.tmpl` | Defines the webhook and validates requests. |
+| `deployment/webhook.service` | Configures the webhook listener as a systemd service. |
+| `/etc/webhook.env` | Stores the webhook secret on EC2. |
+| `.github/workflows/docker-publish.yml` | Builds and publishes Docker images to Docker Hub. |
+
+
 # Resources
 
 The following resources helped me complete this project:
