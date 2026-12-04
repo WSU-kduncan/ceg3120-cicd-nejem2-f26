@@ -57,7 +57,7 @@ flowchart TD
     class K,L,M,N result
     class O,P note
 ```
-## Deployment Architecture
+## Deployment Architecture Project 7 
 
 The diagram below shows how GitHub Actions, Docker Hub, GitHub Webhooks, and the EC2 instance work together to automatically deploy the website.
 
