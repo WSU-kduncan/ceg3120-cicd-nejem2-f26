@@ -353,6 +353,10 @@ The following resources helped me complete this project:
 
 - Semantic Versioning: Used to understand major, minor, and patch version numbers.
 
+- **adnanh/webhook GitHub Repository:** https://github.com/adnanh/webhook
+
+- **Ubuntu Documentation:** https://documentation.ubuntu.com/
+
 ## Generative AI Assistance
 
 I used OpenAI ChatGPT to help understand the project requirements and complete the implementation.
