@@ -59,6 +59,10 @@
 ## github actions showing the successful v1.2.0 workflow 
 <img width="1462" height="292" alt="image" src="https://github.com/user-attachments/assets/498754a0-4657-4b96-9370-ccc11cdb876e" />
 
+## proof of testing the webhook when creating a invalid signature checking the logs and confirming that it didn't change and not went through 
+<img width="922" height="232" alt="image" src="https://github.com/user-attachments/assets/6feb8f18-a2fa-42cc-b1e3-764e75cd3b55" />
+
+
 
 
 
