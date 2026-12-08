@@ -10,7 +10,7 @@ User=ubuntu
 Group=ubuntu
 WorkingDirectory=/home/ubuntu/ceg3120-cicd-nejem2-f26
 EnvironmentFile=/etc/webhook.env
-ExecStart=/usr/bin/webhook -hooks /home/ubuntu/ceg3120-cicd-nejem2-f26/deployment/hooks.json -template -verbose -port 9000
+ExecStart=/usr/bin/webhook -hooks /home/ubuntu/ceg3120-cicd-nejem2-f26/deployment/hooks.json -verbose -port 9000
 Restart=on-failure
 RestartSec=5
 
