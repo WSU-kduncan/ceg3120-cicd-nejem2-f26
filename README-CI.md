@@ -357,6 +357,14 @@ The following resources helped me complete this project:
 
 - **Ubuntu Documentation:** https://documentation.ubuntu.com/
 
+## Troubleshooting section
+
+- While doing the live demo I encoutered and error where the webhook logs are not going through and its giving me an error messege so when I make a chnage to website everything seem to work but its not updated after checking the hooks file I have changed the name from .tmpl to just .json I there was quotes on line 11 that was causeing the error I deleted them and then ran the image again and it worked.
+
+### What is getenv
+
+- Getenv is used to retrieve environment variables from the operating system. In my project, it allows the webhook to access the GitHub webhook secret without hardcoding it into the configuration file. This helps protect sensitive information and allows the webhook to verify incoming requests.
+
 ## Generative AI Assistance
 
 I used OpenAI ChatGPT to help understand the project requirements and complete the implementation.
@@ -366,5 +374,7 @@ Some of the prompts I used included:
 - "Explain what each section of the GitHub Actions YAML file does."
 - "Help me troubleshoot the Docker username and password required error."
 - "Explain how to use Git tags for semantic versioning."
+
+- researching the getenv command and what it does, because it was used in the script file and it was in the provided repo that the proffesor gave us 
 
 ChatGPT was used for explanations, troubleshooting, workflow guidance, and documentation assistance. I performed the project setup, ran the commands, tested the Docker containers, and verified the published images myself.
